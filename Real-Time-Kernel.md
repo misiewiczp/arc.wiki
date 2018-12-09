@@ -45,4 +45,20 @@ tar cfz /var/www/html/rt-rpi-4.14.tgz mnt
 ```
 
 
+**Once you log onto your Raspberry PI**, download new kernel, make backups and copy kernel files ... I download it from my server (51.68.155.40)
+```
+wget http://51.68.155.40/rt-rpi-4.14.tgz
+tar xfz rt-rpi-4.14.tgz
+mkdir /backup
+cp -R /boot/ /backup/
+cp -R mnt/fat32/* /boot/
+cp -R mnt/ext4/lib/modules/4.14.81-rt47-v7+/ /lib/modules/
+```
+
+After reboot your Raspberry should run Real-Time kernel ... Execute 
+```
+uname -r
+```
+The result should be: "4.14.81-rt47-v7+"
+
 
