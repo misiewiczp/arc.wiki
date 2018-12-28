@@ -3,9 +3,9 @@ I decided to have a low-cost try&fry Raspberry Pi to handle some electrical issu
 This page is a short overview of how I prepared Raspberry Pi Zero (no Wifi, no Headers).
 
 In general you need to buy:
-* Raspberry Pi Zero - I bought the one without headers and Wifi hoping to develop some new skills in soldering
-* USB-To-TTL converter - it has to be 3.3V on Rx/Tx, otherwise you will fry your RPI Zero
-* MicroSD Card
+* [Raspberry Pi Zero](https://botland.com.pl/pl/moduly-i-zestawy-raspberry-pi-zero/5215-raspberry-pi-zero-v13-512mb-ram.html) - I bought the one without headers and Wifi hoping to develop some new skills in soldering
+* [USB-To-TTL converter](https://botland.com.pl/pl/konwertery-usb-uart-rs232-rs485/3727-przejsciowka-usb-na-przewody-zenskie-z-konwerterem-usb-uart-pl2303.html) - it has to be 3.3V on Rx/Tx, otherwise you will fry your RPI Zero
+* [MicroSD Card](https://botland.com.pl/pl/karty-pamieci-microsd-sd/2123-karta-pamieci-goodram-m1aa-microsd-16gb-60mbs-uhs-i-klasa-10-z-adapterem-5908267913208.html)
 
 I also used:
 * my Windows laptop to create bootable SD card
