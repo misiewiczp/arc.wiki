@@ -25,6 +25,6 @@ The basic steps are mostly described over the Internet:
 A couple of things to remember though:
 * You don't have Internet connection on RPI Zero, so it is impossible to download required PPP packages - you have to copy them to MicroSD when preparing it - I used "apt download libpcap0.8 ppp" command on RPI 3 (not as root) and copied them via WinSCP onto "/boot" partition of SD Card (only this one is accessible from Windows)
 * If you mess up something with "cmdline.txt" you will not be able to connect to your RPI Zero (you will have to edit this file from Windows)
-* It was important to execute "iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE" at the end, in order for RPI 3 to actually route packages
+* It was important to execute "iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE" at the end, in order for RPI 3 to actually route packages
 
 * 
