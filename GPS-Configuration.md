@@ -5,6 +5,7 @@ I wanted to:
 * change default Baud Rate from 9600 to 115200 - to minimize latency on data transfer
 * limit amount of NMEA messages (left only GPMRC)
 * increase frequency of NMEA messages (from 1Hz to 5Hz)
+* disable input messages to GPS to be only in UBX - otherwise @RPI I received lots of NMEA errors *58 - probably related to some issues with serial connection
 
 My desktop computer is Ubuntu 18.04, and software supporting GPS is u-center from Waveshare.
 
@@ -16,3 +17,5 @@ So I had to:
 After connection the GPS receiver was available at /dev/ttyUSB0 .
 
 To access this device from u-center I had to change permissions (chmod 777 /dev/ttyUSB0) - it has to be done everytime USB cable is reconnected.
+
+
