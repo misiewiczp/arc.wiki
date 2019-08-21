@@ -18,4 +18,6 @@ After connection the GPS receiver was available at /dev/ttyUSB0 .
 
 To access this device from u-center I had to change permissions (chmod 777 /dev/ttyUSB0) - it has to be done everytime USB cable is reconnected.
 
+Eventually, it seems that configuration is not saved on the GPS device, so I have to reconfigure it everytime I try to use it - I made a python script using UBX protocol to change all the settings: ctrl.app/src/sensor/gps_config.py
+
 
